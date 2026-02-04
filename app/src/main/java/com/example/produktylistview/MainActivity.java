@@ -76,6 +76,21 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onItemClick(AdapterView<?> adapterView, View view, int i, long l) {
 
+                /*
+                Wersja funkcji: 1.0.2
+
+                Funkcja ta jest obsługiwana przez naciśnięcie elementu w ListView.
+                Jest on połączony z odpowiadającym mu obiektem klasy Produkt.
+                Naciśnięcie elementu zmienia jego atrybut odpowiadający jego dostępności
+                z wartości true na false lub odwrotnie.
+                ArrayAdapter jest powiadamiany o zmienionym zbiorze danych.
+
+                UPDATE: Wizualne przedstawienie braku dostępności produktu przez
+                przekreślenie tekstu
+                
+                */
+                
+
                 if(listaProd.get(i).isCzyDostepny()){
                     listaProd.get(i).setCzyDostepny(false);
 
